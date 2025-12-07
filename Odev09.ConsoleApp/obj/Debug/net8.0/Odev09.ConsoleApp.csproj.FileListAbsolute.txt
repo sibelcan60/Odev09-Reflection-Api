@@ -1,0 +1,14 @@
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\bin\Debug\net8.0\Odev09.ConsoleApp.exe
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\bin\Debug\net8.0\Odev09.ConsoleApp.deps.json
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\bin\Debug\net8.0\Odev09.ConsoleApp.runtimeconfig.json
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\bin\Debug\net8.0\Odev09.ConsoleApp.dll
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\bin\Debug\net8.0\Odev09.ConsoleApp.pdb
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.AssemblyInfo.cs
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.dll
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\refint\Odev09.ConsoleApp.dll
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.pdb
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\Odev09.ConsoleApp.genruntimeconfig.cache
+C:\Users\Sibel\source\repos\Odev09Solution\Odev09.ConsoleApp\obj\Debug\net8.0\ref\Odev09.ConsoleApp.dll
